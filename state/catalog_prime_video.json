@@ -919,6 +919,14 @@
     "url": "https://www.amazon.co.jp/gp/video/detail/B0H719S8ZH",
     "video_url": "https://www.youtube.com/embed/sJC5XdSV7XQ"
   },
+  "サマータイムレンダ": {
+    "image_url": "https://m.media-amazon.com/images/S/pv-target-images/7dc06fb4e478e3b276fd3bb5521be4bd432df79ff5e8386ebac1fd344651f7e8._UR1920,1080_SX480_FMjpg_.jpg",
+    "release": "2026-12-04",
+    "seen_at": "2026-12-03T22:00:54.613391+00:00",
+    "title": "サマータイムレンダ",
+    "url": "https://www.amazon.co.jp/gp/video/detail/B0DW6Q717F",
+    "video_url": null
+  },
   "サラリーマン金太郎": {
     "image_url": "https://m.media-amazon.com/images/S/pv-target-images/41c30d746cd65256c7a9ca7f29b653f5ce1f242d9971889fa732acfe12987461._UR1920,1080_SX480_FMjpg_.jpg",
     "release": "2026-08-01",
@@ -2431,6 +2439,22 @@
     "url": "https://www.amazon.co.jp/gp/video/detail/B0H6T9JD7F",
     "video_url": "https://www.youtube.com/embed/36JDA7oxID0"
   },
+  "劇場版天元突破グレンラガン紅蓮篇": {
+    "image_url": "https://m.media-amazon.com/images/S/pv-target-images/1c57e62649cfd1c572b1e6999fff8ea7873aaa7994b9e1a345716ffb2c00db4f._UR1920,1080_SX480_FMjpg_.png",
+    "release": "2026-12-04",
+    "seen_at": "2026-12-03T22:00:54.613391+00:00",
+    "title": "劇場版 天元突破グレンラガン 紅蓮篇",
+    "url": "https://www.amazon.co.jp/gp/video/detail/B0FHJLQNTG",
+    "video_url": null
+  },
+  "劇場版天元突破グレンラガン螺巌篇": {
+    "image_url": "https://m.media-amazon.com/images/S/pv-target-images/0764276b0e5f12bba1a28a3d7ef8b70e22da447bbd770e673d67c6f60324bd38._UR1920,1080_SX480_FMjpg_.png",
+    "release": "2026-12-04",
+    "seen_at": "2026-12-03T22:00:54.613391+00:00",
+    "title": "劇場版 天元突破グレンラガン 螺巌篇",
+    "url": "https://www.amazon.co.jp/gp/video/detail/B0FLPTYYQV",
+    "video_url": null
+  },
   "劇場版幼女戦記": {
     "image_url": "https://m.media-amazon.com/images/S/pv-target-images/efd6c9ab52f4b91a5e697a746a96bda610ee01aa4714e8d31d3a2b1965da5a25._UR1920,1080_SX480_FMjpg_.jpg",
     "release": "2026-07-11",
@@ -2686,6 +2710,14 @@
     "title": "天は赤い河のほとり",
     "url": "https://www.amazon.co.jp/gp/video/detail/B0H6WXSZ19",
     "video_url": "https://www.youtube.com/embed/qpFcQ1Bek08"
+  },
+  "天元突破グレンラガン": {
+    "image_url": "https://m.media-amazon.com/images/S/pv-target-images/e789bee81e9ba53f3acccb352db8ede2cc6632c6864e334650f640db9d258a9f._UR1920,1080_SX480_FMjpg_.png",
+    "release": "2026-12-04",
+    "seen_at": "2026-12-03T22:00:54.613391+00:00",
+    "title": "天元突破グレンラガン",
+    "url": "https://www.amazon.co.jp/gp/video/detail/B0HRNG8BLX",
+    "video_url": null
   },
   "天幕のジャードゥーガル": {
     "image_url": "https://m.media-amazon.com/images/S/pv-target-images/a0e91ed78581f815b8d8e378a8b3bab1ce0d129a37ca4bd8e7ccb73ce9b55a72._UR1920,1080_SX480_FMjpg_.jpg",
