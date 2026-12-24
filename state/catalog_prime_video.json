@@ -455,6 +455,14 @@
     "url": "https://www.amazon.co.jp/gp/video/detail/B0H7RJVZ5T",
     "video_url": "https://www.youtube.com/embed/KJw6ZZaMOWA"
   },
+  "けいおん": {
+    "image_url": "https://m.media-amazon.com/images/S/pv-target-images/599b332b237c95bebd2bc127fd2d8c5fec7a671f488ffdb306106ea551db4cfb._UR1920,1080_SX480_FMjpg_.png",
+    "release": "2026-12-25",
+    "seen_at": "2026-12-24T22:00:55.356970+00:00",
+    "title": "けいおん!",
+    "url": "https://www.amazon.co.jp/gp/video/detail/B0HTTSTXN2",
+    "video_url": null
+  },
   "ここは俺に任せて先に行けと言ってから10年がたったら伝説になっていた": {
     "image_url": "https://m.media-amazon.com/images/S/pv-target-images/cf60abdbd638916c6d64c34a0191a599698ab0dba1c52bcb2e79b3f3e1106a4c._UR1920,1080_SX480_FMjpg_.jpg",
     "release": "2026-07-03",
@@ -2805,6 +2813,22 @@
     "seen_at": "2026-12-12T22:00:51.959984+00:00",
     "title": "化物語",
     "url": "https://www.amazon.co.jp/gp/video/detail/B0DVTH7348",
+    "video_url": null
+  },
+  "北斗の拳": {
+    "image_url": "https://m.media-amazon.com/images/S/pv-target-images/84f159c2a1a177b25b853a5525e00a536e3ee2ff3561b8a9f13cfc071c0c5bf6._UR1920,1080_SX480_FMjpg_.png",
+    "release": "2026-12-25",
+    "seen_at": "2026-12-24T22:00:55.356970+00:00",
+    "title": "北斗の拳",
+    "url": "https://www.amazon.co.jp/gp/video/detail/B0CPBM67ZW",
+    "video_url": null
+  },
+  "北斗の拳2": {
+    "image_url": "https://m.media-amazon.com/images/S/pv-target-images/4deb30395d54b6170ce375646803244258946e8c656b782b6a6c4a0549600659._UR1920,1080_SX480_FMjpg_.png",
+    "release": "2026-12-25",
+    "seen_at": "2026-12-24T22:00:55.356970+00:00",
+    "title": "北斗の拳2",
+    "url": "https://www.amazon.co.jp/gp/video/detail/B0D498ZHVZ",
     "video_url": null
   },
   "千歳くんはラムネ瓶のなか第2クール": {
