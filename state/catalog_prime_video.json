@@ -607,6 +607,22 @@
     "url": "https://www.amazon.co.jp/gp/video/detail/B0GX183Y9B",
     "video_url": null
   },
+  "はたらく細胞": {
+    "image_url": "https://m.media-amazon.com/images/S/pv-target-images/cea840d9ad417b061f868dd7b527b627910918979008181fc268a1effd39ddbf._UR1920,1080_SX480_FMjpg_.png",
+    "release": "2026-12-27",
+    "seen_at": "2026-12-26T22:00:57.118135+00:00",
+    "title": "はたらく細胞",
+    "url": "https://www.amazon.co.jp/gp/video/detail/B0FC5NS23W",
+    "video_url": null
+  },
+  "はたらく細胞black": {
+    "image_url": "https://m.media-amazon.com/images/S/pv-target-images/2c7551b500bed486af7e8347a8c2b418abe93392a991c36c1fcd653550240874._UR1920,1080_SX480_FMjpg_.jpg",
+    "release": "2026-12-27",
+    "seen_at": "2026-12-26T22:00:57.118135+00:00",
+    "title": "はたらく細胞BLACK",
+    "url": "https://www.amazon.co.jp/gp/video/detail/B0FNLNQJ56",
+    "video_url": null
+  },
   "はたらく魔王さま": {
     "image_url": "https://m.media-amazon.com/images/S/pv-target-images/83f926fef7b0298cb4f36ef68c16cb3340da0147586d4ce8430df0017c8b5039._UR1920,1080_SX480_FMjpg_.jpg",
     "release": "2026-06-15",
@@ -1078,6 +1094,14 @@
     "title": "スカイスクレイパー",
     "url": "https://www.amazon.co.jp/gp/video/detail/B0B6HLQLRY",
     "video_url": null
+  },
+  "スピリットサークル": {
+    "image_url": null,
+    "release": "2026-12-27",
+    "seen_at": "2026-12-26T22:00:57.118135+00:00",
+    "title": "スピリットサークル",
+    "url": null,
+    "video_url": "https://www.youtube.com/embed/gpmQFJ8Rvh8"
   },
   "スピリットスタリオンオブザシマロン": {
     "image_url": "https://m.media-amazon.com/images/S/pv-target-images/8a50a6de0ba376c1474fe60fec36007b0dc2f57afe597ea3505901331a613b09._UR1920,1080_SX480_FMjpg_.jpg",
