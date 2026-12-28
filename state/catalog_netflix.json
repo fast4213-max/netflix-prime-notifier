@@ -623,6 +623,14 @@
     "url": "https://www.netflix.com/title/82736186",
     "video_url": "https://www.youtube.com/embed/ofqVZRqvPRo"
   },
+  "ザファブル": {
+    "image_url": "https://occ-0-993-988.1.nflxso.net/dnm/api/v6/0Eb3NfBIvubYFEExIfxGad4Rm2s/AAAABUvACEuDVo1HC2Rv8mFsE_P3ptltA-tupGJMpWMFeUW0x1Fxgy5K6hoc-3IIszJvuw0DOhA0WGifHhkKqTpgT93IqLMkGObnwQk.jpg?r=b06",
+    "release": "2026-12-29",
+    "seen_at": "2026-12-28T22:01:18.418726+00:00",
+    "title": "ザ・ファブル",
+    "url": "https://www.netflix.com/title/83303562",
+    "video_url": null
+  },
   "シュレック": {
     "image_url": "https://occ-0-993-988.1.nflxso.net/dnm/api/v6/0Qzqdxw-HG1AiOKLWWPsFOUDA2E/AAAABYvRG1NbJ5Qk9c71TcHFxjDeMtfTIQY_teSgEBtCe_0bBXG9vaBf4Yxq271PHG71fK_yezQLAYuTKGugj2k3iz-CO05KgGWCodU.jpg?r=1a4",
     "release": "2026-08-27",
@@ -829,6 +837,14 @@
     "seen_at": "2026-09-30T15:00:00+00:00",
     "title": "ハロウィンわくわくコレクション",
     "url": "https://www.netflix.com/title/81947450",
+    "video_url": null
+  },
+  "バッドガイズ2": {
+    "image_url": "https://occ-0-993-988.1.nflxso.net/dnm/api/v6/0Eb3NfBIvubYFEExIfxGad4Rm2s/AAAABWBQvHsczb5TCi4bMZ_o5yF8hgh5724E-zbMHWZQo-6N0IbUd59aTgt5HTcAEqIE4bk6XcZMYx2ndPI16fizTWT3f32oNnC-_5g.jpg?r=8c0",
+    "release": "2026-12-29",
+    "seen_at": "2026-12-28T22:01:18.418726+00:00",
+    "title": "バッドガイズ２",
+    "url": "https://www.netflix.com/title/82175765",
     "video_url": null
   },
   "バービーのくるみ割り人形": {
@@ -1221,6 +1237,14 @@
     "seen_at": "2026-09-13T15:00:00+00:00",
     "title": "人狼 JIN-ROH",
     "url": "https://www.netflix.com/title/70014614",
+    "video_url": null
+  },
+  "凶乱令嬢ニアリストン病弱令嬢に転生した神殺しの武人の華麗なる無双録": {
+    "image_url": "https://occ-0-993-988.1.nflxso.net/dnm/api/v6/0Eb3NfBIvubYFEExIfxGad4Rm2s/AAAABf8iBNbImCcQDEXOqMsNyeyBH8v9dpeoUv8zUDjioydgeQhv8dycGJGQJgR-c7S44Re3S5hZJ6eTCAAXBJTLJbPdItJm7jlJDAo.jpg?r=4e8",
+    "release": "2026-12-29",
+    "seen_at": "2026-12-28T22:01:18.418726+00:00",
+    "title": "凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録",
+    "url": "https://www.netflix.com/title/83406002",
     "video_url": null
   },
   "刃牙道第2クール": {
