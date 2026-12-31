@@ -311,6 +311,14 @@
     "url": "https://www.amazon.co.jp/gp/video/detail/B0HKDKQF6J",
     "video_url": "https://www.youtube.com/embed/4iOFqQ1E4Mo"
   },
+  "tvアニメすだちの魔王城": {
+    "image_url": "https://m.media-amazon.com/images/S/pv-target-images/ee2a200a4f1d081efa5b0344f30f4278914f1593630b826e8b5d15b9b32c4f01._UR1920,1080_SX480_FMjpg_.jpg",
+    "release": "2026-12-31",
+    "seen_at": "2026-12-31T22:01:00.468237+00:00",
+    "title": "TVアニメ『すだちの魔王城』",
+    "url": "https://www.amazon.co.jp/gp/video/detail/B0HWK75PTS",
+    "video_url": null
+  },
   "tvアニメすだちの魔王城放送直前解禁特番": {
     "image_url": "https://m.media-amazon.com/images/S/pv-target-images/ee2a200a4f1d081efa5b0344f30f4278914f1593630b826e8b5d15b9b32c4f01._UR1920,1080_SX480_FMjpg_.jpg",
     "release": "2026-12-24",
@@ -373,6 +381,14 @@
     "seen_at": "2026-12-12T22:00:51.959984+00:00",
     "title": "〈物語〉シリーズ オフ&モンスターシーズン",
     "url": "https://www.amazon.co.jp/gp/video/detail/B0D4J8WVY2",
+    "video_url": null
+  },
+  "〈物語〉シリーズオフ&モンスターシーズン業物語かれんオウガ": {
+    "image_url": "https://m.media-amazon.com/images/S/pv-target-images/c546adcbf4161be6b74c71d07240078568aef0ed48a827acc15624d25a309528._UR1920,1080_SX480_FMjpg_.jpg",
+    "release": "2026-12-31",
+    "seen_at": "2026-12-31T22:01:00.468237+00:00",
+    "title": "〈物語〉シリーズ オフ&モンスターシーズン 業物語 かれんオウガ",
+    "url": "https://www.amazon.co.jp/gp/video/detail/B0HV52XSKP",
     "video_url": null
   },
   "〈物語〉シリーズセカンドシーズン": {
@@ -1911,6 +1927,78 @@
     "url": "https://www.amazon.co.jp/gp/video/detail/B0HKDN9LFV",
     "video_url": null
   },
+  "ルパン三世tvsp#01バイバイリバティ危機一発": {
+    "image_url": "https://m.media-amazon.com/images/S/pv-target-images/f085946bc2cd901de36c1174ab45bb076384b7f665043e9ea19ed8761a35b91a._UR1920,1080_SX480_FMjpg_.jpg",
+    "release": "2027-01-01",
+    "seen_at": "2026-12-31T22:01:00.468237+00:00",
+    "title": "ルパン三世TVSP #01 バイバイ・リバティ-・危機一発!",
+    "url": "https://www.amazon.co.jp/gp/video/detail/B0FJMV2GF3",
+    "video_url": null
+  },
+  "ルパン三世tvsp#05ルパン暗殺指令": {
+    "image_url": "https://m.media-amazon.com/images/S/pv-target-images/0c96837445a9f03f4d8f80fef98bf5355867f281cf8a109e238e2851e9efe5fe._UR1920,1080_SX480_FMjpg_.jpg",
+    "release": "2027-01-01",
+    "seen_at": "2026-12-31T22:01:00.468237+00:00",
+    "title": "ルパン三世TVSP #05 ルパン暗殺指令",
+    "url": "https://www.amazon.co.jp/gp/video/detail/B0H6X4CSDC",
+    "video_url": null
+  },
+  "ルパン三世tvsp#07ハリマオの財宝を追え": {
+    "image_url": "https://m.media-amazon.com/images/S/pv-target-images/f3e92470783126afc7dda932bf9c5498fdb26f2b91059a8fb2ee265043431b16._UR1920,1080_SX480_FMjpg_.jpg",
+    "release": "2027-01-01",
+    "seen_at": "2026-12-31T22:01:00.468237+00:00",
+    "title": "ルパン三世TVSP #07 ハリマオの財宝を追え!!",
+    "url": "https://www.amazon.co.jp/gp/video/detail/B0H6SGRM7K",
+    "video_url": null
+  },
+  "ルパン三世トワイライト☆ジェミニの秘密": {
+    "image_url": "https://m.media-amazon.com/images/S/pv-target-images/a78030a0a5e05e546e2ed29654123e6694239881caba20d999c9f44222f978a8._UR1920,1080_SX480_FMjpg_.jpg",
+    "release": "2027-01-01",
+    "seen_at": "2026-12-31T22:01:00.468237+00:00",
+    "title": "ルパン三世 トワイライト☆ジェミニの秘密",
+    "url": "https://www.amazon.co.jp/gp/video/detail/B0HH5GKNM2",
+    "video_url": null
+  },
+  "ルパン三世ナポレオンの辞書を奪え": {
+    "image_url": "https://m.media-amazon.com/images/S/pv-target-images/e4ad203c3a32fe912271858554e7edf60b306a66ca4f4f1a979cdbe130091fa0._UR1920,1080_SX480_FMjpg_.jpg",
+    "release": "2027-01-01",
+    "seen_at": "2026-12-31T22:01:00.468237+00:00",
+    "title": "ルパン三世 ナポレオンの辞書を奪え",
+    "url": "https://www.amazon.co.jp/gp/video/detail/B0HB419JNL",
+    "video_url": null
+  },
+  "ルパン三世プリズンオブザパスト": {
+    "image_url": "https://m.media-amazon.com/images/S/pv-target-images/587a85396067e75df812032ed14b4761fc43b68b48817f96ceaedb1f31a08f5b._UR1920,1080_SX480_FMjpg_.jpg",
+    "release": "2027-01-01",
+    "seen_at": "2026-12-31T22:01:00.468237+00:00",
+    "title": "ルパン三世 プリズン・オブ・ザ・パスト",
+    "url": "https://www.amazon.co.jp/gp/video/detail/B0HS5X1T3Z",
+    "video_url": null
+  },
+  "ルパン三世ヘミングウェイペーパーの謎": {
+    "image_url": "https://m.media-amazon.com/images/S/pv-target-images/ff4fdd4b13944e35798b39462e0e6bab133a1385ef50eb2dc5093bcfd9a3048d._UR1920,1080_SX480_FMjpg_.jpg",
+    "release": "2027-01-01",
+    "seen_at": "2026-12-31T22:01:00.468237+00:00",
+    "title": "ルパン三世 ヘミングウェイ・ペーパーの謎",
+    "url": "https://www.amazon.co.jp/gp/video/detail/B0H9VQQ9P5",
+    "video_url": null
+  },
+  "ルパン三世ロシアより愛をこめて": {
+    "image_url": "https://m.media-amazon.com/images/S/pv-target-images/c3da526b2eb701f458a6a46597ce5928fbdefc8ba040c0a795b695a04f4515ec._UR1920,1080_SX480_FMjpg_.jpg",
+    "release": "2027-01-01",
+    "seen_at": "2026-12-31T22:01:00.468237+00:00",
+    "title": "ルパン三世 ロシアより愛をこめて",
+    "url": "https://www.amazon.co.jp/gp/video/detail/B0H8R15BLV",
+    "video_url": null
+  },
+  "ルパン三世燃えよ斬鉄剣": {
+    "image_url": "https://m.media-amazon.com/images/S/pv-target-images/8b9ccf59deb68544a02286893b10fcfe35b1b705b6f9a30fd417efbea7885f64._UR1920,1080_SX480_FMjpg_.jpg",
+    "release": "2027-01-01",
+    "seen_at": "2026-12-31T22:01:00.468237+00:00",
+    "title": "ルパン三世 燃えよ斬鉄剣",
+    "url": "https://www.amazon.co.jp/gp/video/detail/B0FM83X3DH",
+    "video_url": null
+  },
   "ルビーギルマンティーンエイジクラーケン": {
     "image_url": "https://m.media-amazon.com/images/S/pv-target-images/f2fdf1928b1434c28e13d2f091bb1e5562e16808b899c2b0e7a25761ae5cc49d._UR1920,1080_SX480_FMjpg_.jpg",
     "release": "2026-07-25",
@@ -3231,6 +3319,14 @@
     "url": "https://www.amazon.co.jp/gp/video/detail/B0CVXYVHQ5",
     "video_url": null
   },
+  "怪盗グルーの月泥棒": {
+    "image_url": "https://m.media-amazon.com/images/S/pv-target-images/d6c9c69fccf42d66a22e7e3f129d510e713f33b6f71990d99df0e727920700e3._UR1920,1080_SX480_FMjpg_.jpg",
+    "release": "2027-01-01",
+    "seen_at": "2026-12-31T22:01:00.468237+00:00",
+    "title": "怪盗グルーの月泥棒",
+    "url": "https://www.amazon.co.jp/gp/video/detail/B0B6SJ18ZJ",
+    "video_url": null
+  },
   "憑物語": {
     "image_url": "https://m.media-amazon.com/images/S/pv-target-images/19d2503d66026051a3a213d88878a252117e51c53ef5135111c2e8d0bf045df1._UR1920,1080_SX480_FMjpg_.png",
     "release": "2026-12-13",
@@ -4199,6 +4295,14 @@
     "url": "https://www.amazon.co.jp/gp/video/detail/B0GZC7N9LJ",
     "video_url": null
   },
+  "穏やか貴族の休暇のすすめ": {
+    "image_url": "https://m.media-amazon.com/images/S/pv-target-images/bf6f9fdcf460f807c2c01e89d70b22f39ae672c9e8c36729a31b43b673480079._UR1920,1080_SX480_FMjpg_.jpg",
+    "release": "2027-01-01",
+    "seen_at": "2026-12-31T22:01:00.468237+00:00",
+    "title": "穏やか貴族の休暇のすすめ。",
+    "url": "https://www.amazon.co.jp/gp/video/detail/B0GFX78YBN",
+    "video_url": null
+  },
   "第三飛行少女隊file01fallingangel": {
     "image_url": "https://m.media-amazon.com/images/S/pv-target-images/70e6047a6e93a1f6b43c9b4cb46b9a0dcdc6ced114a30639ce22954773296ce1._UR1920,1080_SX480_FMjpg_.jpg",
     "release": "2026-05-01",
@@ -4517,6 +4621,14 @@
     "seen_at": "2026-07-10T15:00:00+00:00",
     "title": "鎧真伝サムライトルーパー 第2クール",
     "url": "https://www.amazon.co.jp/gp/video/detail/B0GF7P9TT4",
+    "video_url": null
+  },
+  "電脳コイル": {
+    "image_url": "https://m.media-amazon.com/images/S/pv-target-images/ad9f31a3bb7b43a09b2f1ebf34be568af65ce6ec6717330ecb86b30c84b26470._UR1920,1080_SX480_FMjpg_.jpg",
+    "release": "2027-01-01",
+    "seen_at": "2026-12-31T22:01:00.468237+00:00",
+    "title": "電脳コイル",
+    "url": "https://www.amazon.co.jp/gp/video/detail/B0HR3Q7Y7D",
     "video_url": null
   },
   "青い花": {
